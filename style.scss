@@ -1,0 +1,45 @@
+// SCSS syntax is similar to CSS but includes additional capabilities. SCSS files use the .scss extension and support all CSS properties. SCSS allows nested rules, variables, mixins, and functions, making it a straightforward and powerful tool for writing styles. 
+$primary-color: #2E8B57; // Seagreen
+$black-text : #000;
+$secondary-paint: #2f2320;
+$font-stack: 'Helvetica', sans-serif;
+$widthof-boxes : 100px;
+$hightof-boxes : 100px;
+$spaceof-10px: 10px;
+$display-flex : flex;
+$text-center: center;
+
+// _mixins.scss
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.Heading-1 {
+    color: $black-text;
+    text-align: $text-center;
+    font-family: $font-stack;
+}
+
+.box-1 {
+    background-color: $primary-color;
+    width: $widthof-boxes;
+    height: $hightof-boxes;
+    margin: $spaceof-10px;
+}
+
+.box-2 {
+    background-color: $secondary-paint;
+    width: $widthof-boxes;
+    height: $hightof-boxes;
+    margin: $spaceof-10px;
+}
+
+.boxes-div {
+    display: $display-flex;
+}
+.nav-div ul{
+    @include flex-center;
+}

@@ -1,0 +1,30 @@
+.Heading-1 {
+  color: #000;
+  text-align: center;
+  font-family: "Helvetica", sans-serif;
+}
+
+.box-1 {
+  background-color: #2E8B57;
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+}
+
+.box-2 {
+  background-color: #2f2320;
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+}
+
+.boxes-div {
+  display: flex;
+}
+
+.nav-div ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}/*# sourceMappingURL=style.css.map */
